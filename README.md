@@ -6,7 +6,14 @@
 
 Entry for the make.fun bounty [Monday Ate My Alarm: Your Funniest One-Line Excuse](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0).
 
-`main.py` writes one funny excuse line (160 characters or fewer) to `/output/entry.txt`.
+The brief asks for exactly one funny excuse line, 160 characters or
+fewer, for the Monday morning where the alarm, the keys and your
+patience all went missing at once. This entry's line blames a
+self-snoozing alarm, keys in witness protection, and a Monday that
+has lawyered up against personhood itself.
+
+`main.py` writes that single line to `/output/entry.txt`, creating
+the output directory first if it does not exist yet.
 
 Run it with:
 

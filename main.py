@@ -1,3 +1,4 @@
+# One excuse line for a Monday morning disaster, 160 characters max.
 import os
 
 LINE = (
